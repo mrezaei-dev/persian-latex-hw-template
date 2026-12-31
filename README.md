@@ -17,7 +17,8 @@ A clean, ready-to-use Persian **XeLaTeX (`xepersian`)** homework and report temp
 1. Clone or download this repository (or upload it as a ZIP to **Overleaf**).
 2. In Overleaf, set the compiler to **XeLaTeX** (`Menu → Compiler → XeLaTeX`).
 3. Edit `titlepage.tex` with your course name, full name, student ID, and date.
-4. Write your homework content in `main.tex` and compile twice:
+4. To change the title page logo, place your new image inside the `img/` folder with the exact same filename (`Logo.png`).
+5. Write your homework content in `main.tex` and compile twice:
 
 ```bash
 xelatex main.tex
@@ -49,7 +50,8 @@ xelatex main.tex
 1. این ریپوزیتوری را دانلود کنید یا مستقیم در **Overleaf** آپلود کنید.
 2. در Overleaf کامپایلر را روی **XeLaTeX** قرار دهید (`Menu → Compiler → XeLaTeX`).
 3. مشخصات درس، نام، شماره دانشجویی و تاریخ را در `titlepage.tex` ویرایش کنید.
-4. محتوای تمرین خود را در `main.tex` بنویسید و کامپایل بگیرید.
+4. اگر می‌خواهید لوگوی صفحه عنوان را تغییر دهید، تصویر جدید را در همان پوشه `img/` و با همان نام دقیق (`Logo.png`) قرار دهید.
+5. محتوای تمرین خود را در `main.tex` بنویسید و کامپایل بگیرید.
 
 </div>
 
